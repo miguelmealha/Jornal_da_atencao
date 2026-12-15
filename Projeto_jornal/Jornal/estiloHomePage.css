@@ -1,0 +1,253 @@
+body {
+  margin: 0;
+  background: #f6f5f2;
+  color: #181818;
+  font-family: Georgia, serif;
+}
+
+.oculto,
+.vista-artigo {
+  display: none;
+}
+
+.cabecalho,
+.principal {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* CABEÇALHO E NAV MELHORADA */
+.cabecalho {
+  text-align: center;
+  padding-top: 24px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #181818;
+  margin-bottom: 24px;
+}
+
+.titulo {
+  margin: 0 0 4px 0;
+  font-size: 36px;
+  cursor: pointer;
+}
+
+.lema {
+  margin: 0 0 16px 0;
+  font-style: italic;
+  font-size: 14px;
+  color: #555555;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 10px 0 6px 0;
+  border-top: 1px solid #d5d0c5;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.menu a {
+  color: #181818;
+  text-decoration: none;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+}
+
+.menu a:hover,
+.menu a.link-ativo {
+  color: #990000;
+  border-bottom-color: #990000;
+}
+
+/* GRELHA 3 - 6 - 3 */
+.grelha {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.col-lateral {
+  width: 25%;
+}
+
+.col-centro {
+  width: 50%;
+  padding: 0 20px;
+  border-left: 1px solid #dcd7cc;
+  border-right: 1px solid #dcd7cc;
+}
+
+.categoria {
+  display: block;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  font-weight: bold;
+  color: #990000;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.cartao,
+.item-minuto {
+  padding-bottom: 14px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid #dcd7cc;
+  cursor: pointer;
+}
+
+.cartao h3,
+.cartao h4 {
+  margin: 0 0 6px 0;
+}
+
+.cartao p,
+.item-minuto p {
+  margin: 0;
+  font-size: 13px;
+  color: #444444;
+}
+
+.caixa-livre {
+  background: #efece6;
+  border: 1px dashed #b8b2a6;
+  padding: 14px;
+  font-size: 13px;
+}
+
+.caixa-livre p {
+  margin: 0;
+}
+
+/* MANCHETE CENTRAL */
+.manchete {
+  cursor: pointer;
+}
+
+.manchete h2 {
+  margin: 0 0 10px 0;
+  font-size: 28px;
+}
+
+.subtitulo {
+  margin: 0 0 14px 0;
+  font-size: 16px;
+  color: #3a3a3a;
+}
+
+.caixa-imagem {
+  background: #e7e2d8;
+  border: 1px solid #cfc9bc;
+  padding: 44px 16px;
+  margin-bottom: 10px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.autor {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: #666666;
+}
+
+.subdestaques {
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid #dcd7cc;
+}
+
+.subdestaques .cartao {
+  width: 50%;
+  background: #ffffff;
+  border: 1px solid #dcd7cc;
+  padding: 14px;
+  margin-bottom: 0;
+}
+
+/* COLUNA DIREITA */
+.titulo-lateral {
+  margin: 0 0 14px 0;
+  padding-left: 8px;
+  border-left: 3px solid #990000;
+  font-size: 18px;
+}
+
+.tempo {
+  display: block;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  color: #990000;
+  margin-bottom: 4px;
+}
+
+/* ARQUIVO INFINITO */
+.arquivo {
+  margin-top: 36px;
+  padding-top: 18px;
+  border-top: 2px solid #181818;
+}
+
+.topo-arquivo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.topo-arquivo h3 {
+  margin: 0;
+}
+
+.lista-arquivo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.lista-arquivo .cartao {
+  width: 32%;
+  background: #ffffff;
+  border: 1px solid #dcd7cc;
+  padding: 16px;
+  margin-bottom: 0;
+}
+
+/* VISTA LEITURA */
+.btn-voltar {
+  background: #181818;
+  color: #ffffff;
+  border: none;
+  padding: 8px 14px;
+  margin-bottom: 16px;
+  cursor: pointer;
+}
+
+.leitura {
+  background: #ffffff;
+  border: 1px solid #dcd7cc;
+  padding: 28px;
+  max-width: 780px;
+  margin: 0 auto 40px auto;
+}
+
+.leitura h1 {
+  margin: 0 0 12px 0;
+  font-size: 28px;
+}
+
+.leitura .autor {
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid #dcd7cc;
+}

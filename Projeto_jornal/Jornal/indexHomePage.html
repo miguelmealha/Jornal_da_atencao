@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>A Gazeta do Real</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="cabecalho">
+  <h1 id="titulo-jornal" class="titulo">A GAZETA DO REAL</h1>
+  <p class="lema">Todas as verdades que cabem na dúvida</p>
+
+  <nav class="menu">
+    <a id="nav-capa" class="link-ativo" href="#">Capa</a>
+    <a id="nav-epistemologia" href="#">Epistemologia</a>
+    <a id="nav-sociedade" href="#">Sociedade</a>
+    <a id="nav-tecnologia" href="#">Tecnologia</a>
+    <a id="nav-opiniao" href="#">Opinião</a>
+  </nav>
+</header>
+
+<main class="principal">
+
+  <div id="vista-capa">
+    <div class="grelha">
+
+      <aside class="col-lateral">
+        <div id="card-esq-1" class="cartao">
+          <span class="categoria">SOCIEDADE</span>
+          <h3>Tribunais enfrentam impasse perante provas de vídeo impossíveis de autenticar</h3>
+          <p>Peritos admitem que marcas sintéticas já não se distinguem das câmaras reais.</p>
+        </div>
+
+        <div id="card-esq-2" class="cartao">
+          <span class="categoria">TECNOLOGIA</span>
+          <h3>Biblioteca Nacional sela jornais impressos anteriores a 2020</h3>
+          <p>Linha de base pré-sintética protege o arquivo histórico.</p>
+        </div>
+
+        <div class="caixa-livre">
+          <span class="categoria">CONTENTOR ESQUERDO</span>
+          <p>Espaço livre para inserires blocos ou breves.</p>
+        </div>
+      </aside>
+
+      <section class="col-centro">
+        <article id="card-principal" class="manchete">
+          <span class="categoria">MANCHETE &bull; EPISTEMOLOGIA</span>
+          <h2>O Fim do Solo Comum: Como perdemos a capacidade de concordar sobre o que aconteceu ontem</h2>
+          <p class="subtitulo">Da fragmentação algorítmica às provas sintéticas indetetáveis, a crise atual já não é de opinião, mas de realidade partilhada.</p>
+          <div class="caixa-imagem">INFOGRAFIA: REFRAÇÃO DO FACTO PRIMÁRIO</div>
+          <p class="autor">Gonçalo Almeida Garrett &amp; Sofia Mendes</p>
+        </article>
+
+        <div class="subdestaques">
+          <div id="sub-1" class="cartao">
+            <span class="categoria">INVESTIGAÇÃO</span>
+            <h4>Quem vigia os algoritmos que vigiam os factos?</h4>
+            <p>Sistemas automáticos sinalizam reportagens rigorosas como enganosas.</p>
+          </div>
+
+          <div id="sub-2" class="cartao">
+            <span class="categoria">JUSTIÇA</span>
+            <h4>Gravações exclusivas travam julgamentos</h4>
+            <p>Duas gravações opostas passam nos testes técnicos.</p>
+          </div>
+        </div>
+      </section>
+
+      <aside class="col-lateral">
+        <h3 class="titulo-lateral">Gazeta ao minuto</h3>
+
+        <div id="minuto-1" class="item-minuto">
+          <span class="tempo">Há 16 segundos</span>
+          <p>Contradição simultânea entre dois boletins oficiais</p>
+        </div>
+
+        <div id="minuto-2" class="item-minuto">
+          <span class="tempo">Há 6 minutos</span>
+          <p>A exaustão como ferramenta de censura na era digital</p>
+        </div>
+
+        <div id="minuto-3" class="item-minuto">
+          <span class="tempo">Há 12 minutos</span>
+          <p>Os pequenos oráculos de bolso e a morte da curiosidade</p>
+        </div>
+
+        <div class="caixa-livre">
+          <span class="categoria">CONTENTOR DIREITO</span>
+          <p>Espaço livre para sondagens ou opinião.</p>
+        </div>
+      </aside>
+
+    </div>
+
+    <section class="arquivo">
+      <div class="topo-arquivo">
+        <h3 id="titulo-feed">Arquivo Contínuo</h3>
+        <span id="contador-artigos">6 despachos</span>
+      </div>
+      <div id="grelha-infinita" class="lista-arquivo"></div>
+    </section>
+  </div>
+
+  <div id="vista-artigo" class="vista-artigo">
+    <button id="btn-voltar" class="btn-voltar" type="button">&larr; Voltar</button>
+    <article class="leitura">
+      <span id="leitor-categoria" class="categoria"></span>
+      <h1 id="leitor-titulo"></h1>
+      <p id="leitor-subtitulo" class="subtitulo"></p>
+      <p id="leitor-autor" class="autor"></p>
+      <div id="leitor-corpo"></div>
+    </article>
+  </div>
+
+</main>
+
+<div id="banco-artigos" class="oculto">
+  <span id="art-cat-0">Epistemologia</span>
+  <span id="art-tit-0">O Fim do Solo Comum: Como perdemos a capacidade de concordar sobre o que aconteceu ontem</span>
+  <span id="art-sub-0">Da fragmentação algorítmica às provas sintéticas indetetáveis, a crise atual já não é de opinião, mas de realidade partilhada.</span>
+  <span id="art-aut-0">Gonçalo Almeida Garrett &amp; Sofia Mendes</span>
+  <div id="art-txt-0">
+    <p>Durante mais de dois séculos, as democracias modernas assentaram num pressuposto silencioso: mesmo quando os cidadãos divergiam sobre o que fazer, partilhavam um inventário básico dos factos.</p>
+    <p>Hoje, o colapso epistémico erode os critérios que permitiam distinguir um registo autêntico de uma fabricação estatística.</p>
+  </div>
+
+  <span id="art-cat-1">Sociedade</span>
+  <span id="art-tit-1">Tribunais enfrentam impasse perante provas de vídeo impossíveis de autenticar</span>
+  <span id="art-sub-1">Peritos admitem que marcas sintéticas já não se distinguem das câmaras reais.</span>
+  <span id="art-aut-1">Tiago Neves</span>
+  <div id="art-txt-1">
+    <p>Em processos julgados em Lisboa e no Porto, defesa e acusação apresentaram gravações mutuamente exclusivas do mesmo espaço à mesma hora.</p>
+    <p>Os laboratórios não encontraram artefactos digitais conclusivos em nenhum dos ficheiros.</p>
+  </div>
+
+  <span id="art-cat-2">Tecnologia</span>
+  <span id="art-tit-2">Biblioteca Nacional sela jornais impressos anteriores a 2020</span>
+  <span id="art-sub-2">Linha de base pré-sintética protege o arquivo histórico.</span>
+  <span id="art-aut-2">Inês Ferreira</span>
+  <div id="art-txt-2">
+    <p>Técnicos digitalizam periódicos portugueses entre 1974 e 2019, gerando assinaturas imutáveis para cada página.</p>
+    <p>O objetivo é impedir a adulteração retroativa do passado documental.</p>
+  </div>
+
+  <span id="art-cat-3">Epistemologia</span>
+  <span id="art-tit-3">Quem vigia os algoritmos que vigiam os factos?</span>
+  <span id="art-sub-3">Sistemas automáticos sinalizam reportagens rigorosas como enganosas.</span>
+  <span id="art-aut-3">Equipa de Investigação</span>
+  <div id="art-txt-3">
+    <p>As plataformas automatizaram quase por completo a atribuição de selos de contexto.</p>
+    <p>Em 38% dos casos analisados, reportagens rigorosas foram sinalizadas por citarem declarações contraditórias.</p>
+  </div>
+
+  <span id="art-cat-4">Opinião</span>
+  <span id="art-tit-4">A exaustão como ferramenta de censura</span>
+  <span id="art-sub-4">Já não é preciso proibir livros quando se afoga o leitor em alertas urgentes.</span>
+  <span id="art-aut-4">Eduardo Lourenço de Castro</span>
+  <div id="art-txt-4">
+    <p>A economia da atenção descobriu que multiplicar avisos esgota a energia cognitiva necessária para verificar fontes.</p>
+  </div>
+
+  <span id="art-cat-5">Opinião</span>
+  <span id="art-tit-5">Os pequenos oráculos de bolso e a morte da curiosidade</span>
+  <span id="art-sub-5">Quando aceitamos a primeira síntese como resposta definitiva, abdicamos de pensar.</span>
+  <span id="art-aut-5">Beatriz Sampaio</span>
+  <div id="art-txt-5">
+    <p>Perguntar deixou de ser o início de uma investigação para se tornar um pedido de encerramento imediato.</p>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

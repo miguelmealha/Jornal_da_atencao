@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>A notícia que mudou</title>
+    <link rel="stylesheet" href="Jogo2.css">
+</head>
+<body>
+<main class="pagina">
+    <p class="aviso" id="aviso">Lê a notícia com atenção. Quando acabares, vamos fazer-te uma pergunta.</p>
+
+    <div class="layout">
+        <!-- Coluna esquerda: mini notícias (o JS adiciona os cartões) -->
+        <aside class="lateral lateral-esq" id="lat-esq" aria-label="Outras notícias"></aside>
+
+        <!-- Coluna central: notícia principal + quiz + resultado -->
+        <div class="centro">
+            <article class="noticia" id="noticia" aria-live="off">
+                <h1 id="titulo"></h1>
+                <div id="paragrafos"></div>
+            </article>
+
+            <button class="btn" id="btn-continuar">Continuar a ler</button>
+
+            <section class="quiz" id="quiz" hidden>
+                <h2>Sobre o que era a notícia no início?</h2>
+                <div class="opcoes" id="opcoes"></div>
+            </section>
+
+            <section class="resultado" id="resultado" hidden>
+                <h2 id="resultado-titulo"></h2>
+                <p id="resultado-texto"></p>
+                <button class="btn" id="btn-reiniciar">Jogar outra vez</button>
+            </section>
+        </div>
+
+        <!-- Coluna direita: mini notícias -->
+        <aside class="lateral lateral-dir" id="lat-dir" aria-label="Outras notícias"></aside>
+    </div>
+</main>
+
+<script src="Jogo2_JS.js"></script>
+</body>
+</html>
