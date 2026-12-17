@@ -161,19 +161,3 @@ body {
 
 .resultado .original { font-family: Georgia, serif; font-style: italic; }
 
-/* ---- Ecrãs pequenos: notícia em cima, cartões em duas colunas por baixo ---- */
-@media (max-width: 900px) {
-    .layout { grid-template-columns: 1fr 1fr; }
-    .centro { grid-column: 1 / -1; grid-row: 1; }
-    .lateral-esq { grid-row: 2; }
-    .lateral-dir { grid-row: 2; }
-}
-@media (max-width: 520px) {
-    .cartao-img { height: 90px; font-size: 2.6rem; }
-    .cartao-texto { display: none; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .bloco-novo, .cartao { animation: none !important; }
-    .muda, .cartao { transition: none; }
-}

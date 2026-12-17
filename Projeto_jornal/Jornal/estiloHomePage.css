@@ -17,7 +17,6 @@ body {
   padding: 0 16px;
 }
 
-/* CABEÇALHO E NAV MELHORADA */
 .cabecalho {
   text-align: center;
   padding-top: 24px;
@@ -65,7 +64,7 @@ body {
   border-bottom-color: #990000;
 }
 
-/* GRELHA 3 - 6 - 3 */
+
 .grelha {
   display: flex;
   align-items: flex-start;
@@ -251,3 +250,14 @@ body {
   margin-bottom: 18px;
   border-bottom: 1px solid #dcd7cc;
 }
+.lista-arquivo {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+.lista-arquivo .cartao {
+  width: auto;
+  margin-bottom: 0;
+}
+
