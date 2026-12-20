@@ -1,0 +1,101 @@
+.questionario-box {
+    max-width: 650px;
+    margin: 24px auto;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #dcd7cc;
+    color: #181818;
+    font-family: Georgia, serif;
+}
+
+.progresso-quest {
+    margin: 0 0 8px 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    color: #990000;
+    text-transform: uppercase;
+}
+
+.texto-pergunta {
+    margin: 0 0 14px 0;
+    font-size: 20px;
+}
+
+.opcoes-pergunta button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    margin-bottom: 8px;
+    padding: 10px 12px;
+    background: #f6f5f2;
+    color: #181818;
+    border: 1px solid #dcd7cc;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.opcoes-pergunta button:hover {
+    border-color: #990000;
+    color: #990000;
+}
+
+.resultado-quest {
+    display: none;
+}
+
+.btn-recomecar {
+    margin-top: 12px;
+    padding: 8px 14px;
+    background: #181818;
+    color: #ffffff;
+    border: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.btn-recomecar:hover {
+    background: #990000;
+}
+
+    /*css da nav*/
+
+.cabecalho{
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 0 16px;
+    text-align: center;
+    padding-top: 24px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #181818;
+    margin-bottom: 24px;
+}
+.menu{
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    padding: 10px 0 6px 0;
+    border-top: 1px solid #d5d0c5;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.menu a {
+    color: #181818;
+    text-decoration: none;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+}
+
+.menu a:hover,
+.menu a.link-ativo {
+    color: #990000;
+    border-bottom-color: #990000;
+}
+    /*ate aqui*/

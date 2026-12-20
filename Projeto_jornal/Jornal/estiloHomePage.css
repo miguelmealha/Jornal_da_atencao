@@ -1,7 +1,7 @@
 body {
   margin: 0;
   background: #f6f5f2;
-  color: #181818;
+  color: #111827 ;
   font-family: Georgia, serif;
 }
 
@@ -12,12 +12,12 @@ body {
 
 .cabecalho,
 .principal {
+
   max-width: 1160px;
   margin: 0 auto;
   padding: 0 16px;
 }
 
-/* CABEÇALHO E NAV MELHORADA */
 .cabecalho {
   text-align: center;
   padding-top: 24px;
@@ -65,7 +65,7 @@ body {
   border-bottom-color: #990000;
 }
 
-/* GRELHA 3 - 6 - 3 */
+
 .grelha {
   display: flex;
   align-items: flex-start;
@@ -251,3 +251,14 @@ body {
   margin-bottom: 18px;
   border-bottom: 1px solid #dcd7cc;
 }
+.lista-arquivo {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+.lista-arquivo .cartao {
+  width: auto;
+  margin-bottom: 0;
+}
+
