@@ -1,30 +1,188 @@
 <!DOCTYPE html>
-<html lang="pt-PT">
+<html lang="pt">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MiniJogo3</title>
+    <title>Mini-Jogo 3 — JORNAL DA ATENÇÃO</title>
     <link rel="stylesheet" href="Jogo3.css">
 </head>
 <body>
-<header>
-<div class="barra-jogo">
-    <div class="barra-jogo-conteudo">
-        <div class="barra-jogo-esq">
-            <a href="index.html" class="link-capa">Capa Editorial</a>
-            <strong class="titulo-jogo">Mini-Jogo 3</strong>
-            <span id="estado-ronda" class="selo selo-neutro">Ronda 1/5</span>
-        </div>
-        <button id="btn-reiniciar" class="btn-secundario" type="button">Reiniciar Jogo</button>
-    </div>
-</div>
+<header class="cabecalho">
+    <h1 id="titulo-jornal" class="titulo">JORNAL DA ATENÇÃO</h1>
+    <p class="lema">Todas as verdades que cabem na dúvida</p>
+
+    <nav class="menu" aria-label="Navegação principal">
+        <a id="nav-capa" href="indexHomePage.html">Início</a>
+        <a id="nav-epistemologia" href="MiniJogo1.html">Questionário</a>
+        <a id="nav-sociedade" href="MiniJogo2.html">Polígrafo</a>
+        <a id="nav-tecnologia" class="link-ativo" aria-current="page" href="MiniJogo3.html">Deteção de desinformação</a>
+    </nav>
 </header>
 
-<main class="principal">
+<main class="conteudo">
+    <section class="barra-jogo" aria-label="Estado da sessão">
+        <div>
+            <span class="legenda-filtro">Mini-Jogo 3 · Preferência Real vs. IA</span>
+            <strong id="mj-etapa">Ronda 1/5</strong>
+        </div>
+        <button id="btn-reiniciar" class="btn btn-secundario" type="button">Reiniciar Jogo</button>
+    </section>
+
+    <section class="painel" aria-label="Progresso e nota editorial">
+        <div class="painel-topo">
+            <div>
+                <h2>5 escolhas: qual notícia prefere?</h2>
+                <p class="legenda-filtro">Rótulos visíveis antes da escolha · Ordem aleatória na fase JS</p>
+            </div>
+            <div>
+                <span class="legenda-filtro">Artigos lidos (0/5)</span>
+                <ol class="slots" aria-label="Progresso de 5 rondas">
+                    <li class="is-atual">1</li>
+                    <li>2</li>
+                    <li>3</li>
+                    <li>4</li>
+                    <li>5</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="nota-editorial">
+            <strong>Nota editorial · Regras das imagens e transparência</strong>
+            <p>Cada ronda apresenta duas notícias com origem identificada (<strong>Notícia real</strong> ou <strong>Gerada por IA</strong>). Podes abrir a leitura completa ou registar a tua preferência.</p>
+        </div>
+    </section>
+
+    <!-- Escolha de notícia (rótulos visíveis) -->
+    <section id="vista-escolha" class="bloco" aria-label="Escolha de notícia">
+        <div class="cabecalho-bloco">
+            <h2>Ronda 1 de 5 — Qual notícia preferes?</h2>
+            <span class="legenda-filtro">Duas opções · Rótulos visíveis</span>
+        </div>
+
+        <div class="opcoes">
+            <article class="cartao">
+                <span class="selo selo-real">Notícia real</span>
+                <h3>Título provisório da notícia verificada (Ronda 1)</h3>
+                <p>Resumo curto da peça jornalística para o protótipo HTML/CSS.</p>
+                <div class="cabecalho-bloco">
+                    <a class="btn btn-secundario" href="#vista-leitura">Ler notícia</a>
+                    <button type="button" class="btn">Preferir esta</button>
+                </div>
+            </article>
+
+            <article class="cartao">
+                <span class="selo selo-ia">Gerada por IA</span>
+                <span class="legenda-filtro">Economia / Simulação IA</span>
+                <h3>Governo prepara teto de 2 €/litro nos combustíveis</h3>
+                <p>Proposta prevê proibir vendas acima de 2 €, com aprovação apontada para o 2.º semestre de 2027.</p>
+                <div class="cabecalho-bloco">
+                    <a class="btn btn-secundario" href="#vista-leitura">Ler notícia</a>
+                    <button type="button" class="btn">Preferir esta</button>
+                </div>
+            </article>
+        </div>
+    </section>
 
 
+    <!-- Leitura do artigo -->
+    <section id="vista-leitura" class="bloco" aria-label="Leitura do artigo">
+        <article class="leitura">
+            <span class="selo selo-real">Notícia real</span>
+            <h2>Leitura 1 de 5 — Título completo do artigo</h2>
+            <figure class="caixa-imagem">
+                <img src="assets/placeholder-noticia.jpg" alt="Ilustração provisória do artigo em leitura">
+                <figcaption>Legenda e origem da imagem (protótipo)</figcaption>
+            </figure>
+            <p>Corpo do artigo para testar tipografia, espaçamento e leitura antes da fase JavaScript.</p>
+            <button type="button" class="btn">Concluir leitura e avançar →</button>
+        </article>
+    </section>
 
+    <!-- Balanço final + referência a estudos -->
+    <section id="vista-balanco" class="bloco" aria-label="Balanço final">
+        <div class="cabecalho-bloco">
+            <div>
+                <span class="legenda-filtro">Relatório final · 5 escolhas concluídas</span>
+                <h2>Balanço das tuas preferências</h2>
+            </div>
+            <button type="button" class="btn">Jogar novamente</button>
+        </div>
+
+        <div class="metricas">
+            <div class="cartao cartao-ok">
+                <span>Preferiu notícias reais</span>
+                <strong class="metrica-valor">2</strong>
+            </div>
+            <div class="cartao cartao-falso">
+                <span>Preferiu notícias por IA</span>
+                <strong class="metrica-valor">3</strong>
+            </div>
+            <div class="cartao">
+                <span>Tendência da sessão</span>
+                <strong>Mais escolhas por IA</strong>
+            </div>
+        </div>
+
+        <div class="nota-editorial">
+            <strong>Contexto de investigação (a citar no relatório)</strong>
+            <p>O <em>Generative AI and News Report 2025</em> (Reuters Institute) regista um fosso de conforto entre notícias humanas e geradas por IA, enquanto estudos sobre rotulagem (ex.: Altay &amp; Gilardi) analisam como os selos afetam perceção e partilha.</p>
+        </div>
+    </section>
+
+    <!--  Análise das 5 rondas -->
+    <section id="vista-analise" class="bloco" aria-label="Análise das 5 escolhas">
+        <div class="cabecalho-bloco">
+            <h2>Análise das 5 rondas</h2>
+            <span class="legenda-filtro">Concluído (5/5)</span>
+        </div>
+
+        <div class="lista-analise">
+            <article class="cartao">
+                <div class="cabecalho-bloco">
+                    <span class="legenda-filtro">Ronda 1 de 5</span>
+                    <span class="selo selo-ia">Preferiste: Gerada por IA</span>
+                </div>
+                <h3>Título escolhido na ronda 1</h3>
+                <p>Espaço para comparar o texto humano e o texto por IA desta ronda.</p>
+            </article>
+
+            <article class="cartao">
+                <div class="cabecalho-bloco">
+                    <span class="legenda-filtro">Ronda 2 de 5</span>
+                    <span class="selo selo-real">Preferiste: Notícia real</span>
+                </div>
+                <h3>Título escolhido na ronda 2</h3>
+                <p>Espaço para comparar o texto humano e o texto por IA desta ronda.</p>
+            </article>
+
+            <article class="cartao">
+                <div class="cabecalho-bloco">
+                    <span class="legenda-filtro">Ronda 3 de 5</span>
+                    <span class="selo selo-ia">Preferiste: Gerada por IA</span>
+                </div>
+                <h3>Título escolhido na ronda 3</h3>
+                <p>Espaço para comparar o texto humano e o texto por IA desta ronda.</p>
+            </article>
+
+            <article class="cartao">
+                <div class="cabecalho-bloco">
+                    <span class="legenda-filtro">Ronda 4 de 5</span>
+                    <span class="selo selo-real">Preferiste: Notícia real</span>
+                </div>
+                <h3>Título escolhido na ronda 4</h3>
+                <p>Espaço para comparar o texto humano e o texto por IA desta ronda.</p>
+            </article>
+
+            <article class="cartao">
+                <div class="cabecalho-bloco">
+                    <span class="legenda-filtro">Ronda 5 de 5</span>
+                    <span class="selo selo-ia">Preferiste: Gerada por IA</span>
+                </div>
+                <h3>Título escolhido na ronda 5</h3>
+                <p>Espaço para comparar o texto humano e o texto por IA desta ronda.</p>
+            </article>
+        </div>
+    </section>
 </main>
-
 </body>
 </html>
