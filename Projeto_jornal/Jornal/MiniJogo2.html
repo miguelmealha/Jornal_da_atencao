@@ -7,36 +7,172 @@
     <link rel="stylesheet" href="Jogo2.css">
 </head>
 <body>
+
+<!--
+  COMO ESTÁ ORGANIZADO (tudo já está escrito aqui, o JS só mostra/esconde):
+
+  - O que tem o atributo  hidden  está escondido. Para mostrar:  elemento.hidden = false
+  - Notícia: título + 4 parágrafos (.bloco). O título e o 1.º cartão de cada lado já aparecem.
+  - Palavras que mudam: <span class="muda"> com várias <span class="v"> lá dentro.
+    Só a primeira variante está visível. O JS esconde uma e mostra a seguinte.
+  - Cartões laterais: 4 de cada lado (.cartao), só o 1.º visível.
+  - Quiz e resultado estão escondidos.
+-->
+
 <main class="pagina">
-    <p class="aviso" id="aviso">Lê a notícia com atenção. Quando acabares, vamos fazer-te uma pergunta.</p>
+
+    <p class="aviso">Lê a notícia com atenção. Quando acabares, vamos fazer-te uma pergunta.</p>
 
     <div class="layout">
-        <!-- Coluna esquerda: mini notícias (o JS adiciona os cartões) -->
-        <aside class="lateral lateral-esq" id="lat-esq" aria-label="Outras notícias"></aside>
 
-        <!-- Coluna central: notícia principal + quiz + resultado -->
+        <!-- ================= COLUNA ESQUERDA ================= -->
+        <aside class="lateral lateral-esq" id="lat-esq" aria-label="Outras notícias">
+
+            <div id="beira" class="cartao">
+                <div class="cartao-img cor1">
+                    <span class="cartao-tag">Desporto</span>
+                    <img id="imagem_beira" src="Imagens_Jogo2/Beira-mar.jpg">
+                </div>
+                <div class="cartao-corpo">
+                    <h3 class="cartao-titulo">Beira-Mar empata com Florgrade FC</h3>
+                    <p class="cartao-texto">Golo do Florgrade FC aos 90+4 deixa os estádio ao rubro</p>
+                </div>
+            </div>
+
+            <div id="ciencia" class="cartao" hidden>
+                <div class="cartao-img cor2">
+                    <span class="cartao-tag">Ciência</span>
+                    <span>🚀</span>
+                </div>
+                <div class="cartao-corpo">
+                    <h3 class="cartao-titulo">Estudantes lançam foguetão artesanal</h3>
+                    <p class="cartao-texto">O projeto chegou aos 300 metros de altitude.</p>
+                </div>
+            </div>
+
+            <div id="comida" class="cartao" hidden>
+                <div class="cartao-img cor3">
+                    <span class="cartao-tag">Comida</span>
+                    <span>🍕</span>
+                </div>
+                <div class="cartao-corpo">
+                    <h3 class="cartao-titulo">Nova pizzaria já tem filas à porta</h3>
+                    <p class="cartao-texto">Massa de 48 horas é o segredo da casa.</p>
+                </div>
+            </div>
+
+            <div id="tecnologia" class="cartao" hidden>
+                <div class="cartao-img cor4">
+                    <span class="cartao-tag">Tecnologia</span>
+                    <span>🤖</span>
+                </div>
+                <div class="cartao-corpo">
+                    <h3 class="cartao-titulo">Robô atende clientes num café do centro</h3>
+                    <p class="cartao-texto">Já serve cafés, mas ainda se engana nos pedidos.</p>
+                </div>
+            </div>
+
+        </aside>
+
+
+        <!-- ================= COLUNA CENTRAL ================= -->
         <div class="centro">
-            <article class="noticia" id="noticia" aria-live="off">
-                <h1 id="titulo"></h1>
-                <div id="paragrafos"></div>
+
+            <article class="noticia" id="noticia">
+
+                <!-- Título (bloco 0) - já visível -->
+                <h1 id="titulo"><span class="muda"><span class="v">Incêndio</span><span class="v" hidden>Festival</span><span class="v" hidden>Inundação</span><span class="v" hidden>Assalto</span></span> no mercado municipal deixa Vila Nova em alerta</h1>
+
+                <div id="paragrafos">
+
+                    <!-- Bloco 1 -->
+                    <p class="bloco" hidden>Na noite de sábado, o <span class="muda"><span class="v">incêndio</span><span class="v" hidden>festival</span><span class="v" hidden>temporal</span><span class="v" hidden>assalto</span></span> começou perto das 21h00, junto à entrada principal do mercado, e rapidamente reuniu <span class="muda"><span class="v">dezenas</span><span class="v" hidden>centenas</span><span class="v" hidden>milhares</span><span class="v" hidden>poucas</span></span> de pessoas.</p>
+
+                    <!-- Bloco 2 -->
+                    <p class="bloco" hidden>Segundo os comerciantes, as <span class="muda"><span class="v">chamas</span><span class="v" hidden>bandas</span><span class="v" hidden>águas</span><span class="v" hidden>sirenes</span></span> chegaram à zona das bancas, obrigando ao encerramento imediato de várias lojas.</p>
+
+                    <!-- Bloco 3 -->
+                    <p class="bloco" hidden>Os <span class="muda"><span class="v">bombeiros</span><span class="v" hidden>músicos</span><span class="v" hidden>moradores</span><span class="v" hidden>polícias</span></span> chegaram em menos de dez minutos e trabalharam durante toda a madrugada.</p>
+
+                    <!-- Bloco 4 (último) -->
+                    <p class="bloco" hidden>O presidente da câmara garantiu que o mercado reabre na próxima semana e agradeceu a todos os envolvidos.</p>
+
+                </div>
             </article>
 
             <button class="btn" id="btn-continuar">Continuar a ler</button>
 
+            <!-- ================= QUIZ (escondido) ================= -->
             <section class="quiz" id="quiz" hidden>
                 <h2>Sobre o que era a notícia no início?</h2>
-                <div class="opcoes" id="opcoes"></div>
+                <div class="opcoes" id="opcoes">
+                    <button class="opcao" data-certa="sim">Incêndio</button>
+                    <button class="opcao">Festival</button>
+                    <button class="opcao">Inundação</button>
+                    <button class="opcao">Assalto</button>
+                </div>
             </section>
 
+            <!-- ================= RESULTADO (escondido) ================= -->
             <section class="resultado" id="resultado" hidden>
-                <h2 id="resultado-titulo"></h2>
-                <p id="resultado-texto"></p>
+                <h2 id="resultado-certo" hidden>Boa atenção!</h2>
+                <h2 id="resultado-errado" hidden>Escapou-te.</h2>
+                <p>O título original era: <span class="original">“Incêndio no mercado municipal deixa Vila Nova em alerta”</span></p>
                 <button class="btn" id="btn-reiniciar">Jogar outra vez</button>
             </section>
+
         </div>
 
-        <!-- Coluna direita: mini notícias -->
-        <aside class="lateral lateral-dir" id="lat-dir" aria-label="Outras notícias"></aside>
+
+        <!-- ================= COLUNA DIREITA ================= -->
+        <aside class="lateral lateral-dir" id="lat-dir" aria-label="Outras notícias">
+
+            <div id="celta" class="cartao">
+                <div  class="cartao-img cor2">
+                    <span class="cartao-tag">Música</span>
+                    <img src="Imagens_Jogo2/banda_celta.jpg">
+                </div>
+                <div class="cartao-corpo">
+                    <h3 class="cartao-titulo">Banda da cidade esgota concerto em minutos</h3>
+                    <p class="cartao-texto">Bilhetes voaram em menos de dez minutos e já há bilhetes a 200€.</p>
+                </div>
+            </div>
+
+            <div id="ambiente" class="cartao" hidden>
+                <div class="cartao-img cor3">
+                    <span class="cartao-tag">Ambiente</span>
+                    <span>🌳</span>
+                </div>
+                <div class="cartao-corpo">
+                    <h3 class="cartao-titulo">Mil árvores plantadas num só fim de semana</h3>
+                    <p class="cartao-texto">Voluntários de todas as idades juntaram-se ao projeto.</p>
+                </div>
+            </div>
+
+            <div id="cinema"class="cartao" hidden>
+                <div class="cartao-img cor4">
+                    <span class="cartao-tag">Cinema</span>
+                    <span>🎬</span>
+                </div>
+                <div class="cartao-corpo">
+                    <h3 class="cartao-titulo">Curta-metragem local vence prémio nacional</h3>
+                    <p class="cartao-texto">Filmada em apenas três dias com orçamento mínimo.</p>
+                </div>
+            </div>
+
+            <div id="viagem" class="cartao" hidden>
+                <div class="cartao-img cor1">
+                    <span class="cartao-tag">Viagens</span>
+                    <span>✈️</span>
+                </div>
+                <div class="cartao-corpo">
+                    <h3 class="cartao-titulo">Voos baratos para o verão já à venda</h3>
+                    <p class="cartao-texto">Há destinos a partir de 19 euros.</p>
+                </div>
+            </div>
+
+        </aside>
+
     </div>
 </main>
 
