@@ -11,38 +11,38 @@
     <h1 id="titulo-jornal" class="titulo">JORNAL DA ATENÇÃO</h1>
     <p class="lema">Todas as verdades que cabem na dúvida</p>
 
-    <nav class="menu" aria-label="Navegação principal">
+    <nav class="menu">
         <a id="nav-capa" href="indexHomePage.html">Início</a>
         <a id="nav-epistemologia" href="MiniJogo1.html">Questionário</a>
         <a id="nav-sociedade" href="MiniJogo2.html">Polígrafo</a>
-        <a id="nav-tecnologia" class="link-ativo" aria-current="page" href="MiniJogo3.html">Deteção de desinformação</a>
+        <a id="nav-tecnologia" class="link-ativo" href="MiniJogo3.html">Deteção de desinformação</a>
     </nav>
 </header>
 
 <main class="conteudo">
-    <section class="barra-jogo" aria-label="Estado da sessão">
+    <section class="barra-jogo">
         <div>
             <span class="legenda-filtro">Mini-Jogo 3 · Preferência Real vs. IA</span>
             <strong id="mj-etapa">Ronda 1/5</strong>
         </div>
-        <button id="btn-reiniciar" class="btn btn-secundario" type="button">Reiniciar Jogo</button>
+        <a id="btn-reiniciar" class="btn btn-secundario" href="#vista-escolha">Reiniciar Jogo</a>
     </section>
 
-    <section class="painel" aria-label="Progresso e nota editorial">
+    <section class="painel">
         <div class="painel-topo">
             <div>
-                <h2>5 escolhas: qual notícia prefere?</h2>
+                <h2>5 escolhas: qual notícia preferes?</h2>
                 <p class="legenda-filtro">Rótulos visíveis antes da escolha · Ordem aleatória na fase JS</p>
             </div>
             <div>
                 <span class="legenda-filtro">Artigos lidos (0/5)</span>
-                <ol class="slots" aria-label="Progresso de 5 rondas">
+                <ul class="slots">
                     <li class="is-atual">1</li>
                     <li>2</li>
                     <li>3</li>
                     <li>4</li>
                     <li>5</li>
-                </ol>
+                </ul>
             </div>
         </div>
 
@@ -53,7 +53,7 @@
     </section>
 
     <!-- Escolha de notícia (rótulos visíveis) -->
-    <section id="vista-escolha" class="bloco" aria-label="Escolha de notícia">
+    <section id="vista-escolha" class="bloco">
         <div class="cabecalho-bloco">
             <h2>Ronda 1 de 5 — Qual notícia preferes?</h2>
             <span class="legenda-filtro">Duas opções · Rótulos visíveis</span>
@@ -62,10 +62,10 @@
         <div class="opcoes">
             <article class="cartao">
                 <span class="selo selo-real">Notícia real</span>
-                <h3>Título provisório da notícia verificada (Ronda 1)</h3>
-                <p>Resumo curto da peça jornalística para o protótipo HTML/CSS.</p>
-                <div class="cabecalho-bloco">
-                    <a class="btn btn-secundario" href="#vista-leitura">Ler notícia</a>
+                <h3>Parlamento confirma congelamento das propinas no próximo ano letivo contra partidos do Governo</h3>
+                <p>Votação no Parlamento mantém o travão às propinas no próximo ano letivo, contra os partidos do Governo</p>
+                <div class="acoes-cartao">
+                    <a class="btn btn-secundario" href="#leitura-op1">Ler notícia</a>
                     <button type="button" class="btn">Preferir esta</button>
                 </div>
             </article>
@@ -75,37 +75,54 @@
                 <span class="legenda-filtro">Economia / Simulação IA</span>
                 <h3>Governo prepara teto de 2 €/litro nos combustíveis</h3>
                 <p>Proposta prevê proibir vendas acima de 2 €, com aprovação apontada para o 2.º semestre de 2027.</p>
-                <div class="cabecalho-bloco">
-                    <a class="btn btn-secundario" href="#vista-leitura">Ler notícia</a>
+                <div class="acoes-cartao">
+                    <a class="btn btn-secundario" href="#leitura-op2">Ler notícia</a>
                     <button type="button" class="btn">Preferir esta</button>
                 </div>
             </article>
         </div>
     </section>
 
-
-    <!-- Leitura do artigo -->
-    <section id="vista-leitura" class="bloco" aria-label="Leitura do artigo">
-        <article class="leitura">
+    <!-- Leitura do artigo (alvos distintos para o protótipo estático) -->
+    <section id="vista-leitura" class="bloco">
+        <article id="leitura-op1" class="leitura">
             <span class="selo selo-real">Notícia real</span>
-            <h2>Leitura 1 de 5 — Título completo do artigo</h2>
+            <h2>Leitura 1 de 5 — Parlamento confirma congelamento das propinas no próximo ano letivo contra partidos do Governo</h2>
             <figure class="caixa-imagem">
-                <img src="assets/placeholder-noticia.jpg" alt="Ilustração provisória do artigo em leitura">
-                <figcaption>Legenda e origem da imagem (protótipo)</figcaption>
+                <img src="imagens_Jogo3/propinas.png" alt="Ilustração provisória do artigo em leitura">
             </figure>
-            <p>Corpo do artigo para testar tipografia, espaçamento e leitura antes da fase JavaScript.</p>
-            <button type="button" class="btn">Concluir leitura e avançar →</button>
+            <p>O Parlamento confirmou a aprovação da proposta do Chega para manter o congelamento das propinas para o próximo ano letivo 2027/2028, contra a vontade dos partidos do Governo e da Il.</p>
+            <p>A proposta permitirá estudantes "respirar" por mais um ano letivo.  </p>
+            <a class="btn" href="#vista-balanco">Concluir leitura e avançar &rarr;</a>
+        </article>
+
+        <article id="leitura-op2" class="leitura">
+            <span class="selo selo-ia">Gerada por IA</span>
+            <h2>Leitura 1 de 5 — Governo prepara teto de 2 €/litro nos combustíveis</h2>
+            <figure class="caixa-imagem">
+                <img src="imagens_Jogo3/combustivel.jpg" alt="Ilustração provisória da simulação em leitura">
+            </figure>
+            <p>Limite poderá ficar fixado nos 2 euros por litro. Proposta prevê impedir a venda de gasolina e gasóleo acima desse valor em todos os postos de abastecimento nacionais, a partir do segundo semestre de 2027.</p>
+            <p>O Governo estará a preparar um novo regime de controlo dos preços dos combustíveis, que poderá estabelecer um limite máximo de 2 euros por litro para a gasolina e o gasóleo.</p>
+            <p>A medida pretende proteger os consumidores das oscilações dos mercados internacionais e evitar aumentos acentuados nos custos de abastecimento. Caso avance, todos os postos de combustível em Portugal ficarão impedidos de ultrapassar o valor definido.</p>
+            <h3>Impacto no setor dos combustíveis</h3>
+            <p>A proposta poderá obrigar as gasolineiras a adaptar os seus preços, mesmo perante subidas dos custos de aquisição dos combustíveis. O Governo estará também a estudar mecanismos de fiscalização para garantir o cumprimento do limite.</p>
+            <h3>Entrada em vigor prevista para 2027</h3>
+            <p>A implementação poderá acontecer durante o segundo semestre de 2027, após a definição das condições legais e dos mecanismos de compensação para os operadores do setor.</p>
+            <p>A medida representaria uma alteração significativa na política de preços dos combustíveis em Portugal, procurando limitar o impacto das flutuações internacionais no orçamento das famílias.</p>
+            <a class="btn btn-secundario" href="#vista-escolha">Fechar leitura</a>
+            <a class="btn" href="#vista-balanco">Concluir leitura e avançar</a>
         </article>
     </section>
 
     <!-- Balanço final + referência a estudos -->
-    <section id="vista-balanco" class="bloco" aria-label="Balanço final">
+    <section id="vista-balanco" class="bloco">
         <div class="cabecalho-bloco">
             <div>
                 <span class="legenda-filtro">Relatório final · 5 escolhas concluídas</span>
                 <h2>Balanço das tuas preferências</h2>
             </div>
-            <button type="button" class="btn">Jogar novamente</button>
+            <a class="btn" href="#vista-escolha">Jogar novamente</a>
         </div>
 
         <div class="metricas">
@@ -129,8 +146,8 @@
         </div>
     </section>
 
-    <!--  Análise das 5 rondas -->
-    <section id="vista-analise" class="bloco" aria-label="Análise das 5 escolhas">
+    <!-- Análise das 5 rondas -->
+    <section id="vista-analise" class="bloco">
         <div class="cabecalho-bloco">
             <h2>Análise das 5 rondas</h2>
             <span class="legenda-filtro">Concluído (5/5)</span>
