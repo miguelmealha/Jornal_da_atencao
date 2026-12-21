@@ -1,7 +1,7 @@
 body {
   margin: 0;
   background: #f6f5f2;
-  color: #111827 ;
+  color: #111827;
   font-family: Georgia, serif;
 }
 
@@ -12,7 +12,6 @@ body {
 
 .cabecalho,
 .principal {
-
   max-width: 1160px;
   margin: 0 auto;
   padding: 0 16px;
@@ -191,7 +190,7 @@ body {
   margin-bottom: 4px;
 }
 
-/* ARQUIVO INFINITO */
+/* ARQUIVO */
 .arquivo {
   margin-top: 36px;
   padding-top: 18px;
@@ -210,17 +209,95 @@ body {
 }
 
 .lista-arquivo {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
   gap: 16px;
 }
 
 .lista-arquivo .cartao {
-  width: 32%;
   background: #ffffff;
   border: 1px solid #dcd7cc;
   padding: 16px;
   margin-bottom: 0;
+}
+
+/* LIGAÇÃO AOS MINIJOGOS (novo) */
+.jogos {
+  margin-top: 36px;
+  padding-top: 18px;
+  border-top: 2px solid #181818;
+  margin-bottom: 40px;
+}
+
+.topo-jogos {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.topo-jogos h3 {
+  margin: 0;
+}
+
+.legenda-jogos {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  font-style: italic;
+  color: #666666;
+}
+
+.lista-jogos {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+/* O cartão inteiro é um link */
+.jogo-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: #ffffff;
+  border: 1px solid #dcd7cc;
+  border-top: 3px solid #990000;
+  padding: 16px;
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.jogo-card h4 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.jogo-card p {
+  margin: 0;
+  flex-grow: 1;
+  font-size: 13px;
+  color: #444444;
+}
+
+.jogo-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 4px 4px 0 #181818;
+}
+
+.jogo-botao {
+  align-self: flex-start;
+  margin-top: 8px;
+  padding: 7px 14px;
+  background: #181818;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.jogo-card:hover .jogo-botao {
+  background: #990000;
 }
 
 /* VISTA LEITURA */
@@ -251,14 +328,3 @@ body {
   margin-bottom: 18px;
   border-bottom: 1px solid #dcd7cc;
 }
-.lista-arquivo {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  gap: 16px;
-}
-
-.lista-arquivo .cartao {
-  width: auto;
-  margin-bottom: 0;
-}
-
