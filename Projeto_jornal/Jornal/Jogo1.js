@@ -81,3 +81,6 @@ window.onload = function() {
         mostrarPergunta();
     }
 };
+document.getElementById("opcoes-pergunta").onclick = function() {
+    window.style.backgroundColor="blue"
+}

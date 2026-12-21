@@ -18,23 +18,29 @@
   </nav>
 </header>
 
+<!-- Um único <main> para a página toda -->
 <main class="principal">
 
+  <!-- ================= VISTA DA CAPA ================= -->
+  <div id="vista-capa">
 
-  <main class="principal">
+    <p class="nota-fontes">Todas as notícias desta capa são reais, publicadas por órgãos de comunicação e resumidas pela nossa redação. A fonte e a data estão indicadas em cada uma.</p>
+
     <div class="grelha">
 
       <aside class="col-lateral">
         <div id="card-esq-1" class="cartao">
           <span class="categoria">SOCIEDADE</span>
-          <h3>Tribunais enfrentam impasse perante provas de vídeo impossíveis de autenticar</h3>
-          <p>Peritos admitem que marcas sintéticas já não se distinguem das câmaras reais.</p>
+          <h3>Portugal avança para travar o acesso livre às redes sociais antes dos 16 anos</h3>
+          <p>Projeto do PSD aprovado na generalidade prevê verificação de idade e limites ao scroll infinito.</p>
+          <span class="fonte">Fonte: Público · 12 fev 2026</span>
         </div>
 
         <div id="card-esq-2" class="cartao">
           <span class="categoria">TECNOLOGIA</span>
-          <h3>Biblioteca Nacional sela jornais impressos anteriores a 2020</h3>
-          <p>Linha de base pré-sintética protege o arquivo histórico.</p>
+          <h3>UE: rotular deepfakes e conteúdos gerados por IA passou a ser obrigação legal</h3>
+          <p>As regras de transparência do AI Act aplicam-se desde 2 de agosto de 2026.</p>
+          <span class="fonte">Fonte: Comissão Europeia</span>
         </div>
 
         <div class="caixa-livre">
@@ -46,23 +52,25 @@
       <section class="col-centro">
         <article id="card-principal" class="manchete">
           <span class="categoria">MANCHETE - EPISTEMOLOGIA</span>
-          <h2>O Fim do Solo Comum: Como perdemos a capacidade de concordar sobre o que aconteceu ontem</h2>
-          <p class="subtitulo">Da fragmentação algorítmica às provas sintéticas indetetáveis, a crise atual já não é de opinião, mas de realidade partilhada.</p>
-          <div class="caixa-imagem">INFOGRAFIA: REFRAÇÃO DO FACTO PRIMÁRIO</div>
-          <p class="autor">Gonçalo Almeida Garrett e Sofia Mendes</p>
+          <h2>Deepfakes: o desafio já deixou de ser detetar o falso e passou a ser provar o autêntico</h2>
+          <p class="subtitulo">Especialistas reunidos na ONU defendem que é preciso certificar a origem de imagens, vídeos e gravações, em vez de depender só de detetores de manipulação.</p>
+          <div class="caixa-imagem">DADOS: denúncias de conteúdos gerados por IA ao NCMEC (EUA): cerca de 5 mil em 2023; mais de 800 mil nos primeiros nove meses de 2026</div>
+          <p class="autor">Fonte: Tatoli (Timor-Leste), com ONU News · 19 dez 2026</p>
         </article>
 
         <div class="subdestaques">
           <div id="sub-1" class="cartao">
             <span class="categoria">INVESTIGAÇÃO</span>
-            <h4>Quem vigia os algoritmos que vigiam os factos?</h4>
-            <p>Sistemas automáticos sinalizam reportagens rigorosas como enganosas.</p>
+            <h4>Quem vigia as notas da comunidade? O conselho da Meta tem dúvidas</h4>
+            <p>O painel independente diz que o atraso e o baixo número de notas põem em causa a eficácia do sistema.</p>
+            <span class="fonte">Fonte: Maldita.es · 26 mar 2026</span>
           </div>
 
           <div id="sub-2" class="cartao">
             <span class="categoria">JUSTIÇA</span>
-            <h4>Gravações exclusivas travam julgamentos</h4>
-            <p>Duas gravações opostas passam nos testes técnicos.</p>
+            <h4>Justiça de São Paulo manda a Meta guardar dados de anúncios com deepfakes de Drauzio Varella</h4>
+            <p>A juíza deu cinco dias à empresa para indicar os números de WhatsApp usados nos golpes.</p>
+            <span class="fonte">Fonte: Conjur · 18 dez 2026</span>
           </div>
         </div>
       </section>
@@ -71,18 +79,21 @@
         <h3 class="titulo-lateral">Notícias ao minuto</h3>
 
         <div id="minuto-1" class="item-minuto">
-          <span class="tempo">Há 16 segundos</span>
-          <p>Contradição simultânea entre dois boletins oficiais</p>
+          <span class="tempo">21 dez 2026</span>
+          <p>Brasil: Câmara aprovou a urgência do marco legal da IA por 298 votos a 154; votação final estava prevista para hoje</p>
+          <span class="fonte">Fonte: MobileTime · Agência Câmara</span>
         </div>
 
         <div id="minuto-2" class="item-minuto">
-          <span class="tempo">Há 6 minutos</span>
-          <p>A exaustão como ferramenta de censura na era digital</p>
+          <span class="tempo">16 jun 2026</span>
+          <p>37% dos portugueses evitam notícias, contra 22% em 2017</p>
+          <span class="fonte">Fonte: ECO / Lusa</span>
         </div>
 
         <div id="minuto-3" class="item-minuto">
-          <span class="tempo">Há 12 minutos</span>
-          <p>Os pequenos oráculos de bolso e a morte da curiosidade</p>
+          <span class="tempo">16 jun 2026</span>
+          <p>Só 7% usam chatbots de IA para notícias por semana e a confiança nessas notícias é de 24%</p>
+          <span class="fonte">Fonte: DNotícias · Líder</span>
         </div>
 
         <div class="caixa-livre">
@@ -93,121 +104,177 @@
 
     </div>
 
+    <!-- ===== NOVO: LIGAÇÃO AOS MINIJOGOS ===== -->
+    <section class="jogos">
+      <div class="topo-jogos">
+        <h3>Testa a tua atenção</h3>
+        <span class="legenda-jogos">Lê as notícias com cuidado: nem tudo é o que parece</span>
+      </div>
+
+      <div class="lista-jogos">
+
+        <a id="jogo-1" class="jogo-card" href="MiniJogo1.html">
+          <span class="categoria">JOGO 1 - QUESTIONÁRIO</span>
+          <h4>Quanto sabes do que acabaste de ler?</h4>
+          <p>Responde a perguntas sobre as notícias e descobre o que ficou na memória.</p>
+          <span class="jogo-botao">Jogar &rarr;</span>
+        </a>
+
+        <a id="jogo-2" class="jogo-card" href="MiniJogo2.html">
+          <span class="categoria">JOGO 2 - POLÍGRAFO</span>
+          <h4>A notícia que mudou</h4>
+          <p>Lê com atenção: as palavras vão mudando enquanto lês. Consegues dizer o que dizia a notícia no início?</p>
+          <span class="jogo-botao">Jogar &rarr;</span>
+        </a>
+
+        <a id="jogo-3" class="jogo-card" href="#">
+          <span class="categoria">JOGO 3 - DETEÇÃO DE DESINFORMAÇÃO</span>
+          <h4>Verdade ou dúvida?</h4>
+          <p>Descobre se consegues distinguir uma notícia verdadeira de uma enganosa.</p>
+          <span class="jogo-botao">Jogar &rarr;</span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ===== ARQUIVO ===== -->
     <section class="arquivo">
       <div class="topo-arquivo">
-          <h3>Arquivo - Despachos</h3>
-          <span class="legenda-filtro">Filtra por secção no menu superior</span>
+        <h3>Arquivo - Despachos</h3>
+        <span class="legenda-filtro">Filtra por secção no menu superior</span>
+      </div>
+      <div class="lista-arquivo">
+        <div id="arq-0" class="cartao cat-epistemologia">
+          <span class="categoria">EPISTEMOLOGIA</span>
+          <h4>Deepfakes: o desafio já deixou de ser detetar o falso e passou a ser provar o autêntico</h4>
+          <p>Especialistas reunidos na ONU defendem que é preciso certificar a origem de imagens, vídeos e gravações.</p>
+          <span class="fonte">Fonte: Tatoli, com ONU News · 19 dez 2026</span>
         </div>
-        <div class="lista-arquivo">
-          <div id="arq-0" class="cartao cat-epistemologia">
-            <span class="categoria">EPISTEMOLOGIA</span>
-            <h4>O Fim do Solo Comum: Como perdemos a capacidade de concordar sobre o que aconteceu ontem</h4>
-            <p>Da fragmentação algorítmica às provas sintéticas indetetáveis, a crise atual já não é de opinião, mas de realidade partilhada.</p>
-          </div>
 
-          <div id="arq-1" class="cartao cat-sociedade">
-            <span class="categoria">SOCIEDADE</span>
-            <h4>Tribunais enfrentam impasse perante provas de vídeo impossíveis de autenticar</h4>
-            <p>Peritos admitem que marcas sintéticas já não se distinguem das câmaras reais.</p>
-          </div>
-
-          <div id="arq-2" class="cartao cat-tecnologia">
-            <span class="categoria">TECNOLOGIA</span>
-            <h4>Biblioteca Nacional sela jornais impressos anteriores a 2020</h4>
-            <p>Linha de base pré-sintética protege o arquivo histórico.</p>
-          </div>
-
-          <div id="arq-3" class="cartao cat-epistemologia">
-            <span class="categoria">EPISTEMOLOGIA</span>
-            <h4>Quem vigia os algoritmos que vigiam os factos?</h4>
-            <p>Sistemas automáticos sinalizam reportagens rigorosas como enganosas.</p>
-          </div>
-
-          <div id="arq-4" class="cartao cat-opiniao">
-            <span class="categoria">OPINIÃO</span>
-            <h4>A exaustão como ferramenta de censura</h4>
-            <p>Já não é preciso proibir livros quando se afoga o leitor em alertas urgentes.</p>
-          </div>
-
-          <div id="arq-5" class="cartao cat-opiniao">
-            <span class="categoria">OPINIÃO</span>
-            <h4>Os pequenos oráculos de bolso e a morte da curiosidade</h4>
-            <p>Quando aceitamos a primeira síntese como resposta definitiva, abdicamos de pensar.</p>
-          </div>
+        <div id="arq-1" class="cartao cat-sociedade">
+          <span class="categoria">SOCIEDADE</span>
+          <h4>Portugal avança para travar o acesso livre às redes sociais antes dos 16 anos</h4>
+          <p>Projeto do PSD aprovado na generalidade prevê verificação de idade e limites ao scroll infinito.</p>
+          <span class="fonte">Fonte: Público · 12 fev 2026</span>
         </div>
-      </section>
-    </main>
+
+        <div id="arq-2" class="cartao cat-tecnologia">
+          <span class="categoria">TECNOLOGIA</span>
+          <h4>UE: rotular deepfakes e conteúdos gerados por IA passou a ser obrigação legal</h4>
+          <p>As regras de transparência do AI Act aplicam-se desde 2 de agosto de 2026.</p>
+          <span class="fonte">Fonte: Comissão Europeia</span>
+        </div>
+
+        <div id="arq-3" class="cartao cat-epistemologia">
+          <span class="categoria">EPISTEMOLOGIA</span>
+          <h4>Quem vigia as notas da comunidade? O conselho da Meta tem dúvidas</h4>
+          <p>O painel independente diz que o atraso e o baixo número de notas põem em causa a eficácia do sistema.</p>
+          <span class="fonte">Fonte: Maldita.es · 26 mar 2026</span>
+        </div>
+
+        <div id="arq-4" class="cartao cat-opiniao">
+          <span class="categoria">ATENÇÃO</span>
+          <h4>Cada vez mais portugueses evitam as notícias</h4>
+          <p>O Digital News Report Portugal 2026 indica que 37% evitam notícias, contra 22% em 2017.</p>
+          <span class="fonte">Fonte: ECO / Lusa · 16 jun 2026</span>
+        </div>
+
+        <div id="arq-5" class="cartao cat-opiniao">
+          <span class="categoria">INTELIGÊNCIA ARTIFICIAL</span>
+          <h4>Chatbots como fonte de notícias: pouco usados e com pouca confiança</h4>
+          <p>Em Portugal, 7% usam-nos semanalmente para notícias e a confiança nas notícias obtidas por IA é de 24%.</p>
+          <span class="fonte">Fonte: DNotícias · 16 jun 2026</span>
+        </div>
+      </div>
+    </section>
+
   </div>
+  <!-- ================= FIM DA VISTA DA CAPA ================= -->
 
+
+  <!-- ================= VISTA DE LEITURA ================= -->
   <div id="vista-artigo" class="vista-artigo">
-    <main class="principal">
-      <button id="btn-voltar" class="btn-voltar" type="button"> Voltar à Capa</button>
-      <article class="leitura">
-        <span id="leitor-categoria" class="categoria"></span>
-        <h1 id="leitor-titulo"></h1>
-        <p id="leitor-subtitulo" class="subtitulo"></p>
-        <p id="leitor-autor" class="autor"></p>
-        <div id="leitor-corpo"></div>
-      </article>
-    </main>
+    <button id="btn-voltar" class="btn-voltar" type="button"> Voltar à Capa</button>
+    <article class="leitura">
+      <span id="leitor-categoria" class="categoria"></span>
+      <h1 id="leitor-titulo"></h1>
+      <p id="leitor-subtitulo" class="subtitulo"></p>
+      <p id="leitor-autor" class="autor"></p>
+      <div id="leitor-corpo"></div>
+    </article>
   </div>
 
+
+  <!-- ================= BANCO DE ARTIGOS (escondido) ================= -->
   <div id="banco-artigos" class="oculto">
     <span id="art-cat-0">Epistemologia</span>
-    <span id="art-tit-0">O Fim do Solo Comum: Como perdemos a capacidade de concordar sobre o que aconteceu ontem</span>
-    <span id="art-sub-0">Da fragmentação algorítmica às provas sintéticas indetetáveis, a crise atual já não é de opinião, mas de realidade partilhada.</span>
-    <span id="art-aut-0">Gonçalo Almeida Garrett; Sofia Mendes</span>
+    <span id="art-tit-0">Deepfakes: o desafio já deixou de ser detetar o falso e passou a ser provar o autêntico</span>
+    <span id="art-sub-0">Especialistas reunidos na ONU defendem que é preciso certificar a origem de imagens, vídeos e gravações, em vez de depender só de detetores de manipulação.</span>
+    <span id="art-aut-0">Tatoli (Timor-Leste), com ONU News · 19 dez 2026</span>
     <div id="art-txt-0">
-      <p>Durante mais de dois séculos, as democracias modernas assentaram num pressuposto silencioso: mesmo quando os cidadãos divergiam sobre o que fazer, partilhavam um inventário básico dos factos.</p>
-      <p>Hoje, o colapso epistémico erode os critérios que permitiam distinguir um registo autêntico de uma fabricação estatística.</p>
+      <p>Numa sessão na sede da ONU, em Nova Iorque, representantes de polícias, empresas tecnológicas, juristas e especialistas em proteção infantil debateram os riscos dos deepfakes, conteúdos criados ou alterados por inteligência artificial que já afetam crianças, fraudes financeiras, eleições e investigações criminais.</p>
+      <p>Os participantes defenderam uma mudança de estratégia. Depois de anos centrados em identificar falsificações, querem agora sistemas que permitam comprovar a origem e o historial de uma imagem ou de um vídeo. Um dos riscos apontados é o chamado “dividendo do mentiroso”: alguém poder desacreditar provas verdadeiras alegando que foram geradas por IA.</p>
+      <p>Segundo os dados do centro norte-americano NCMEC citados na sessão, as denúncias ligadas a conteúdos gerados por IA passaram de cerca de cinco mil em 2023 para mais de 800 mil nos primeiros nove meses de 2026. Os especialistas admitem que credenciais digitais e marcas de água não são infalíveis.</p>
+      <p class="fonte-artigo">Fonte: <a href="https://pt.tatoli.tl/2026/12/19/deepfakes-desafiam-a-verdade-e-tornam-cada-vez-mais-dificil-provar-a-autenticidade-das-imagens/" target="_blank" rel="noopener">Tatoli, 19 dez 2026</a> (com base em ONU News). Resumo da nossa redação.</p>
     </div>
 
     <span id="art-cat-1">Sociedade</span>
-    <span id="art-tit-1">Tribunais enfrentam impasse perante provas de vídeo impossíveis de autenticar</span>
-    <span id="art-sub-1">Peritos admitem que marcas sintéticas já não se distinguem das câmaras reais.</span>
-    <span id="art-aut-1">Tiago Neves</span>
+    <span id="art-tit-1">Portugal avança para travar o acesso livre às redes sociais antes dos 16 anos</span>
+    <span id="art-sub-1">Projeto do PSD aprovado na generalidade prevê verificação de idade e limites a funcionalidades que criam dependência.</span>
+    <span id="art-aut-1">Público; Jornal Económico · 12 fev 2026</span>
     <div id="art-txt-1">
-      <p>Em processos julgados em Lisboa e no Porto, defesa e acusação apresentaram gravações mutuamente exclusivas do mesmo espaço à mesma hora.</p>
-      <p>Os laboratórios não encontraram artefactos digitais conclusivos em nenhum dos ficheiros.</p>
+      <p>A 12 de fevereiro de 2026, a Assembleia da República aprovou na generalidade um projeto de lei do PSD que eleva para 16 anos a idade mínima para o acesso autónomo às redes sociais. Entre os 13 e os 16 anos, a utilização passaria a exigir consentimento parental expresso e verificado. Abaixo dos 13 continua proibida. O Chega e a IL votaram contra.</p>
+      <p>A verificação da idade passaria pela Chave Móvel Digital ou por um sistema equivalente. A proposta prevê ainda proibir funcionalidades associadas à dependência digital, como o autoplay e a rolagem infinita.</p>
+      <p>O diploma seguiu para a especialidade. Em novembro de 2026, um explicador da Caixa Geral de Depósitos ainda descrevia a proposta como em estudo, e a Comissão Europeia tinha apresentado, a 17 de setembro de 2026, a proposta de regulamento EU KIDS Act sobre a proteção de menores no ambiente digital.</p>
+      <p class="fonte-artigo">Fontes: <a href="https://www.publico.pt/2026/02/12/sociedade/noticia/parlamento-aprova-restricoes-uso-livre-redes-sociais-menores-16-anos-2164612" target="_blank" rel="noopener">Público, 12 fev 2026</a>; <a href="https://jornaleconomico.sapo.pt/noticias/parlamento-aprova-restricao-as-redes-sociais-de-criancas-ate-os-16-anos/" target="_blank" rel="noopener">Jornal Económico</a>; <a href="https://www.cgd.pt/Site/Saldo-Positivo/formacao-e-tecnologia/Pages/idade-minima-redes-sociais-portugal-criancas.aspx" target="_blank" rel="noopener">CGD, 16 nov 2026</a>. Resumo da nossa redação.</p>
     </div>
 
     <span id="art-cat-2">Tecnologia</span>
-    <span id="art-tit-2">Biblioteca Nacional sela jornais impressos anteriores a 2020</span>
-    <span id="art-sub-2">Linha de base pré-sintética protege o arquivo histórico.</span>
-    <span id="art-aut-2">Inês Ferreira</span>
+    <span id="art-tit-2">UE: rotular deepfakes e conteúdos gerados por IA passou a ser obrigação legal</span>
+    <span id="art-sub-2">As regras de transparência do AI Act aplicam-se desde 2 de agosto de 2026 e há um código de práticas para ajudar a cumpri-las.</span>
+    <span id="art-aut-2">Comissão Europeia</span>
     <div id="art-txt-2">
-      <p>Técnicos digitalizam periódicos portugueses entre 1974 e 2019, gerando assinaturas imutáveis para cada página.</p>
-      <p>O objetivo é impedir a adulteração retroativa do passado documental.</p>
+      <p>Segundo a Comissão Europeia, as obrigações de transparência do artigo 50.º do AI Act aplicam-se desde 2 de agosto de 2026. O objetivo é reduzir os riscos de engano e manipulação: os sistemas têm de marcar e permitir detetar conteúdos gerados por IA, e os deepfakes e certas publicações geradas ou manipuladas por IA têm de ser rotulados.</p>
+      <p>Para apoiar a aplicação, peritos independentes elaboraram, com o Gabinete de IA, um Código de Prática sobre a transparência de conteúdos gerados por IA. A adesão ao código é voluntária, mas as obrigações do AI Act são legais. Quem o subscrever pode usá-lo para demonstrar que cumpre as regras.</p>
+      <p>O código tem duas partes: regras de marcação e deteção, dirigidas aos fornecedores de sistemas de IA generativa, e regras de rotulagem de deepfakes e de texto gerado por IA, dirigidas a quem utiliza esses sistemas e publica os conteúdos.</p>
+      <p class="fonte-artigo">Fonte: <a href="https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content" target="_blank" rel="noopener">Comissão Europeia, Código de Prática sobre transparência de conteúdos gerados por IA</a>. Resumo da nossa redação.</p>
     </div>
 
     <span id="art-cat-3">Epistemologia</span>
-    <span id="art-tit-3">Quem vigia os algoritmos que vigiam os factos?</span>
-    <span id="art-sub-3">Sistemas automáticos sinalizam reportagens rigorosas como enganosas.</span>
-    <span id="art-aut-3">Equipa de Investigação</span>
+    <span id="art-tit-3">Quem vigia as notas da comunidade? O conselho da Meta tem dúvidas</span>
+    <span id="art-sub-3">O painel independente diz que o atraso e o baixo número de notas levantam sérias dúvidas sobre a eficácia do sistema contra a desinformação.</span>
+    <span id="art-aut-3">Maldita.es · 26 mar 2026</span>
     <div id="art-txt-3">
-      <p>As plataformas automatizaram quase por completo a atribuição de selos de contexto.</p>
-      <p>Em 38% dos casos analisados, reportagens rigorosas foram sinalizadas por citarem declarações contraditórias.</p>
+      <p>Num relatório divulgado a 26 de março de 2026, o Conselho de Supervisão da Meta, um grupo de peritos independentes que revê algumas das decisões de moderação da empresa, concluiu que, se a Meta encara as notas da comunidade como a sua principal estratégia contra a desinformação, o desenho do programa pode limitar a sua capacidade de a travar.</p>
+      <p>O painel apontou o atraso na publicação das notas e o baixo número de notas publicadas. Quis também deixar claro que a introdução das notas não deve levar ao fim da verificação de factos, e que os dois sistemas são compatíveis.</p>
+      <p>A Meta anunciou o modelo de notas da comunidade em janeiro de 2025, começando pelos Estados Unidos. A Maldita.es, que publicou a notícia, faz parte do programa de verificação independente da Meta na Europa.</p>
+      <p class="fonte-artigo">Fonte: <a href="https://maldita.es/policy/20260326/consejo-asesor-meta-notas-comunidad-desinformacion/" target="_blank" rel="noopener">Maldita.es, 26 mar 2026</a> (em espanhol). Resumo da nossa redação.</p>
     </div>
 
-    <span id="art-cat-4">Opinião</span>
-    <span id="art-tit-4">A exaustão como ferramenta de censura</span>
-    <span id="art-sub-4">Já não é preciso proibir livros quando se afoga o leitor em alertas urgentes.</span>
-    <span id="art-aut-4">Eduardo Lourenço de Castro</span>
+    <span id="art-cat-4">Atenção</span>
+    <span id="art-tit-4">Cada vez mais portugueses evitam as notícias</span>
+    <span id="art-sub-4">O Digital News Report Portugal 2026 indica que 37% evitam notícias frequentemente ou algumas vezes, contra 22% em 2017.</span>
+    <span id="art-aut-4">ECO / Lusa · 16 jun 2026</span>
     <div id="art-txt-4">
-      <p>A economia da atenção descobriu que multiplicar avisos esgota a energia cognitiva necessária para verificar fontes.</p>
+      <p>O Digital News Report Portugal 2026, divulgado a 16 de junho pelo OberCom em parceria com o Reuters Institute da Universidade de Oxford, mostra que 37% dos portugueses evitam notícias frequentemente ou algumas vezes. Em 2017, eram 22%.</p>
+      <p>A investigadora ouvida pela Lusa considera a tendência preocupante e nota que acontece sobretudo entre os mais jovens e as mulheres.</p>
+      <p>Ao mesmo tempo, Portugal continua entre os países que mais confiam nos media: 51% dos inquiridos confiam nas notícias, contra 66% em 2015. E três em cada quatro dizem-se preocupados com a desinformação.</p>
+      <p class="fonte-artigo">Fontes: <a href="https://eco.sapo.pt/2026/06/16/51-dos-portugueses-confia-nas-noticias/" target="_blank" rel="noopener">ECO / Lusa, 16 jun 2026</a>; <a href="https://www.noticiasaominuto.com/pais/3005967/digital-news-report-2026-noticias-ao-minuto-e-2-meio-com-mais-alcance" target="_blank" rel="noopener">Notícias ao Minuto</a>. Resumo da nossa redação.</p>
     </div>
 
-    <span id="art-cat-5">Opinião</span>
-    <span id="art-tit-5">Os pequenos oráculos de bolso e a morte da curiosidade</span>
-    <span id="art-sub-5">Quando aceitamos a primeira síntese como resposta definitiva, abdicamos de pensar.</span>
-    <span id="art-aut-5">Beatriz Sampaio</span>
+    <span id="art-cat-5">Inteligência Artificial</span>
+    <span id="art-tit-5">Chatbots como fonte de notícias: pouco usados e com pouca confiança</span>
+    <span id="art-sub-5">Em Portugal, 7% recorrem a chatbots de IA para notícias todas as semanas e a confiança nas notícias obtidas por IA é de 24%.</span>
+    <span id="art-aut-5">DNotícias; Líder · 16 jun 2026</span>
     <div id="art-txt-5">
-      <p>Perguntar deixou de ser o início de uma investigação para se tornar um pedido de encerramento imediato.</p>
+      <p>Segundo o Digital News Report Portugal 2026, 7% dos inquiridos usam chatbots de IA para notícias semanalmente, contra 10% no conjunto dos mercados analisados.</p>
+      <p>A confiança nas notícias obtidas através de IA é de 24%: acima da das redes sociais (21%), mas muito abaixo da confiança nas notícias em geral (51%) e nos motores de pesquisa (40%).</p>
+      <p>O relatório conclui que os chatbots servem sobretudo para resumir conteúdos, esclarecer dúvidas e contextualizar informação, e não como substituto direto do jornalismo: funcionam, para já, como uma camada adicional de mediação.</p>
+      <p class="fonte-artigo">Fontes: <a href="https://www.dnoticias.pt/2026/6/16/495667-digital-news-report-portugal-2026-aponta-forte-preocupacao-com-a-desinformacao/" target="_blank" rel="noopener">DNotícias, 16 jun 2026</a>; <a href="https://lidermagazine.sapo.pt/noticias-em-portugal-37-evitam-nas-e-so-8-pagam-pelo-digital/" target="_blank" rel="noopener">Líder</a>. Resumo da nossa redação.</p>
     </div>
   </div>
 
-
-  </main>
+</main>
 
 <script src="scriptHomePage.js"></script>
 </body>
