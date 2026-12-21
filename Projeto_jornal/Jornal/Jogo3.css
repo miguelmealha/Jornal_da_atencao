@@ -115,7 +115,7 @@ img {
     text-transform: uppercase;
 }
 
-/*SLOTS DE PROGRESSO (1 A 5) */
+/* SLOTS DE PROGRESSO (1 A 5) */
 .slots {
     display: flex;
     gap: 6px;
@@ -147,7 +147,7 @@ img {
     color: #fcfbf7;
 }
 
-/*GRELHAS: OPÇÕES, MÉTRICAS E ANÁLISE */
+/* GRELHAS: OPÇÕES, MÉTRICAS E ANÁLISE */
 .opcoes,
 .metricas,
 .lista-analise {
@@ -176,7 +176,7 @@ img {
     color: #44423d;
 }
 
-/*SELOS DE ORIGEM (NOTÍCIA REAL VS. GERADA POR IA)*/
+/* SELOS DE ORIGEM (NOTÍCIA REAL VS. GERADA POR IA)*/
 .selo {
     display: inline-block;
     align-self: flex-start;
@@ -200,7 +200,7 @@ img {
     border-color: #990000;
 }
 
-/*VISTA DE LEITURA E BALANÇO FINAL*/
+/* VISTA DE LEITURA E BALANÇO FINAL*/
 .leitura {
     max-width: 72ch;
 }
