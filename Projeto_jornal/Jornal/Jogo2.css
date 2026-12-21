@@ -1,5 +1,40 @@
 * { box-sizing: border-box; }
 
+.cabecalho{
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 0 16px;
+    text-align: center;
+    padding-top: 24px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #181818;
+    margin-bottom: 24px;
+}
+.menu{
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    padding: 10px 0 6px 0;
+    border-top: 1px solid #d5d0c5;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.menu a {
+    color: #181818;
+    text-decoration: none;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+}
+
+.menu a:hover,
+.menu a.link-ativo {
+    color: #990000;
+    border-bottom-color: #990000;
+}
+
 body {
     margin: 0;
     background: #f7f5f0;

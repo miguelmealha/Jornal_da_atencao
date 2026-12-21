@@ -7,22 +7,18 @@
     <link rel="stylesheet" href="Jogo2.css">
 </head>
 <body>
+<header class="cabecalho">
+    <h1 id="titulo-jornal" class="titulo">JORNAL DA ATENÇÃO</h1>
+    <p class="lema">Todas as verdades que cabem na dúvida</p>
 
-<!--
-  COMO ESTÁ ORGANIZADO (tudo já está escrito aqui, o JS só mostra/esconde):
-
-  - O que tem o atributo  hidden  está escondido. Para mostrar:  elemento.hidden = false
-  - Notícia: título + 4 parágrafos (.bloco). O título e o 1.º cartão de cada lado já aparecem.
-  - Palavras que mudam: <span class="muda"> com várias <span class="v"> lá dentro.
-    Só a primeira variante está visível. O JS esconde uma e mostra a seguinte.
-  - Cartões laterais: 4 de cada lado (.cartao), só o 1.º visível.
-  - Quiz e resultado estão escondidos.
--->
-
+    <nav class="menu">
+        <a id="nav-capa" href="indexHomePage.html">Inicio</a>
+        <a id="nav-epistemologia"   href="#">Questionário</a>
+        <a id="nav-sociedade" class="link-ativo" href="MiniJogo2.html">Polígrafo</a>
+        <a id="nav-tecnologia"  href="#">Deteção de desinformação</a>
+    </nav>
+</header>
 <main class="pagina">
-
-    <p class="aviso">Lê a notícia com atenção. Quando acabares, vamos fazer-te uma pergunta.</p>
-
     <div class="layout">
 
         <!-- ================= COLUNA ESQUERDA ================= -->
@@ -42,7 +38,7 @@
             <div id="ciencia" class="cartao" hidden>
                 <div class="cartao-img cor2">
                     <span class="cartao-tag">Ciência</span>
-                    <span>🚀</span>
+                    <img src="Imagens_Jogo2/Foguetão.jpeg">
                 </div>
                 <div class="cartao-corpo">
                     <h3 class="cartao-titulo">Estudantes lançam foguetão artesanal</h3>
@@ -53,7 +49,7 @@
             <div id="comida" class="cartao" hidden>
                 <div class="cartao-img cor3">
                     <span class="cartao-tag">Comida</span>
-                    <span>🍕</span>
+                    <img src="Imagens_Jogo2/pizzaria.webp">
                 </div>
                 <div class="cartao-corpo">
                     <h3 class="cartao-titulo">Nova pizzaria já tem filas à porta</h3>
@@ -64,7 +60,7 @@
             <div id="tecnologia" class="cartao" hidden>
                 <div class="cartao-img cor4">
                     <span class="cartao-tag">Tecnologia</span>
-                    <span>🤖</span>
+                    <img src="Imagens_Jogo2/robo.jpg">
                 </div>
                 <div class="cartao-corpo">
                     <h3 class="cartao-titulo">Robô atende clientes num café do centro</h3>
@@ -81,43 +77,61 @@
             <article class="noticia" id="noticia">
 
                 <!-- Título (bloco 0) - já visível -->
-                <h1 id="titulo"><span class="muda"><span class="v">Incêndio</span><span class="v" hidden>Festival</span><span class="v" hidden>Inundação</span><span class="v" hidden>Assalto</span></span> no mercado municipal deixa Vila Nova em alerta</h1>
+                <h1 id="titulo"><span class="muda" data-bloco="0"><span class="v">Incêndio</span><span class="v" hidden>Explosão</span><span class="v" hidden>Fuga de gás</span><span class="v" hidden>Derrocada</span></span> no <span class="muda" data-bloco="0"><span class="v">mercado</span><span class="v" hidden>pavilhão</span><span class="v" hidden>armazém</span><span class="v" hidden>teatro</span></span> municipal deixa Vila Nova em alerta</h1>
 
                 <div id="paragrafos">
 
                     <!-- Bloco 1 -->
-                    <p class="bloco" hidden>Na noite de sábado, o <span class="muda"><span class="v">incêndio</span><span class="v" hidden>festival</span><span class="v" hidden>temporal</span><span class="v" hidden>assalto</span></span> começou perto das 21h00, junto à entrada principal do mercado, e rapidamente reuniu <span class="muda"><span class="v">dezenas</span><span class="v" hidden>centenas</span><span class="v" hidden>milhares</span><span class="v" hidden>poucas</span></span> de pessoas.</p>
+                    <p class="bloco" hidden>Na noite de <span class="muda" data-bloco="1"><span class="v">sábado</span><span class="v" hidden>domingo</span><span class="v" hidden>sexta-feira</span><span class="v" hidden>segunda-feira</span></span>, o <span class="muda" data-bloco="1"><span class="v">incêndio</span><span class="v" hidden>alarme</span><span class="v" hidden>estrondo</span><span class="v" hidden>aluimento</span></span> começou perto das <span class="muda" data-bloco="1"><span class="v">21h00</span><span class="v" hidden>21h30</span><span class="v" hidden>22h15</span><span class="v" hidden>23h00</span></span>, junto à <span class="muda" data-bloco="1"><span class="v">entrada principal</span><span class="v" hidden>porta lateral</span><span class="v" hidden>zona de carga</span><span class="v" hidden>bilheteira</span></span>, e rapidamente reuniu <span class="muda" data-bloco="1"><span class="v">trinta</span><span class="v" hidden>quarenta</span><span class="v" hidden>cinquenta</span><span class="v" hidden>sessenta</span></span> curiosos.</p>
 
                     <!-- Bloco 2 -->
-                    <p class="bloco" hidden>Segundo os comerciantes, as <span class="muda"><span class="v">chamas</span><span class="v" hidden>bandas</span><span class="v" hidden>águas</span><span class="v" hidden>sirenes</span></span> chegaram à zona das bancas, obrigando ao encerramento imediato de várias lojas.</p>
+                    <p class="bloco" hidden>Segundo os <span class="muda" data-bloco="2"><span class="v">comerciantes</span><span class="v" hidden>vizinhos</span><span class="v" hidden>funcionários</span><span class="v" hidden>seguranças</span></span>, a situação tornou-se crítica ao fim de <span class="muda" data-bloco="2"><span class="v">cinco</span><span class="v" hidden>oito</span><span class="v" hidden>doze</span><span class="v" hidden>quinze</span></span> minutos, obrigando ao encerramento imediato de <span class="muda" data-bloco="2"><span class="v">várias lojas</span><span class="v" hidden>duas ruas</span><span class="v" hidden>três pisos</span><span class="v" hidden>todas as saídas</span></span>.</p>
 
                     <!-- Bloco 3 -->
-                    <p class="bloco" hidden>Os <span class="muda"><span class="v">bombeiros</span><span class="v" hidden>músicos</span><span class="v" hidden>moradores</span><span class="v" hidden>polícias</span></span> chegaram em menos de dez minutos e trabalharam durante toda a madrugada.</p>
+                    <p class="bloco" hidden>Os <span class="muda" data-bloco="3"><span class="v">bombeiros</span><span class="v" hidden>socorristas</span><span class="v" hidden>técnicos</span><span class="v" hidden>engenheiros</span></span> chegaram em <span class="muda" data-bloco="3"><span class="v">sete</span><span class="v" hidden>nove</span><span class="v" hidden>onze</span><span class="v" hidden>catorze</span></span> minutos e trabalharam durante <span class="muda" data-bloco="3"><span class="v">toda a madrugada</span><span class="v" hidden>três horas</span><span class="v" hidden>a noite inteira</span><span class="v" hidden>o resto do dia</span></span>.</p>
 
-                    <!-- Bloco 4 (último) -->
-                    <p class="bloco" hidden>O presidente da câmara garantiu que o mercado reabre na próxima semana e agradeceu a todos os envolvidos.</p>
+                    <!-- Bloco 4 (último, sem palavras que mudam) -->
+                    <p class="bloco" hidden>O presidente da câmara garantiu que o espaço reabre na próxima semana e agradeceu a todos os envolvidos.</p>
 
                 </div>
             </article>
 
             <button class="btn" id="btn-continuar">Continuar a ler</button>
 
-            <!-- ================= QUIZ (escondido) ================= -->
+            <!-- ================= QUIZ 1 (escondido) ================= -->
             <section class="quiz" id="quiz" hidden>
-                <h2>Sobre o que era a notícia no início?</h2>
+                <h2>A situação tornou-se crítica ao fim de quanto tempo?</h2>
                 <div class="opcoes" id="opcoes">
-                    <button class="opcao" data-certa="sim">Incêndio</button>
-                    <button class="opcao">Festival</button>
-                    <button class="opcao">Inundação</button>
-                    <button class="opcao">Assalto</button>
+                    <button class="opcao">Ao fim de 8 minutos</button>
+                    <button class="opcao">Desde o início</button>
+                    <button class="opcao" data-certa="sim">Ao fim de 5 minutos</button>
+                    <button class="opcao">Ao fim de 12 minutos</button>
                 </div>
             </section>
 
-            <!-- ================= RESULTADO (escondido) ================= -->
+            <!-- ================= RESULTADO DO QUIZ 1 (escondido) ================= -->
             <section class="resultado" id="resultado" hidden>
                 <h2 id="resultado-certo" hidden>Boa atenção!</h2>
                 <h2 id="resultado-errado" hidden>Escapou-te.</h2>
                 <p>O título original era: <span class="original">“Incêndio no mercado municipal deixa Vila Nova em alerta”</span></p>
+                <button class="btn" id="btn-proxima">Próxima pergunta</button>
+            </section>
+
+            <!-- ================= QUIZ 2 (escondido) ================= -->
+            <section class="quiz" id="quiz2" hidden>
+                <h2>Quantas pessoas se juntaram no local?</h2>
+                <div class="opcoes" id="opcoes2">
+                    <button class="opcao">Quarenta</button>
+                    <button class="opcao" data-certa="sim">Trinta</button>
+                    <button class="opcao">Sessenta</button>
+                    <button class="opcao">Cinquenta</button>
+                </div>
+            </section>
+
+            <!-- ================= RESULTADO DO QUIZ 2 (escondido) ================= -->
+            <section class="resultado" id="resultado2" hidden>
+                <h2 id="resultado2-certo" hidden>Boa atenção!</h2>
+                <h2 id="resultado2-errado" hidden>Escapou-te, não deixes que coisas secundárias te distraiam.</h2>
                 <button class="btn" id="btn-reiniciar">Jogar outra vez</button>
             </section>
 
@@ -128,7 +142,7 @@
         <aside class="lateral lateral-dir" id="lat-dir" aria-label="Outras notícias">
 
             <div id="celta" class="cartao">
-                <div  class="cartao-img cor2">
+                <div class="cartao-img cor2">
                     <span class="cartao-tag">Música</span>
                     <img src="Imagens_Jogo2/banda_celta.jpg">
                 </div>
@@ -141,7 +155,7 @@
             <div id="ambiente" class="cartao" hidden>
                 <div class="cartao-img cor3">
                     <span class="cartao-tag">Ambiente</span>
-                    <span>🌳</span>
+                    <img src="Imagens_Jogo2/florestas.webp">
                 </div>
                 <div class="cartao-corpo">
                     <h3 class="cartao-titulo">Mil árvores plantadas num só fim de semana</h3>
@@ -149,10 +163,10 @@
                 </div>
             </div>
 
-            <div id="cinema"class="cartao" hidden>
+            <div id="cinema" class="cartao" hidden>
                 <div class="cartao-img cor4">
                     <span class="cartao-tag">Cinema</span>
-                    <span>🎬</span>
+                    <img src="Imagens_Jogo2/cinema.jpg">
                 </div>
                 <div class="cartao-corpo">
                     <h3 class="cartao-titulo">Curta-metragem local vence prémio nacional</h3>
@@ -163,7 +177,7 @@
             <div id="viagem" class="cartao" hidden>
                 <div class="cartao-img cor1">
                     <span class="cartao-tag">Viagens</span>
-                    <span>✈️</span>
+                    <img src="Imagens_Jogo2/voos.webp">
                 </div>
                 <div class="cartao-corpo">
                     <h3 class="cartao-titulo">Voos baratos para o verão já à venda</h3>
